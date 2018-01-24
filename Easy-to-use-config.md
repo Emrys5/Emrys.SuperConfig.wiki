@@ -54,7 +54,7 @@
   </userInfo>
 </configuration>
 ```
-## A new class name is UserInfo
+## 2.A new class name is UserInfo
 ```
 class UserInfo
 {
@@ -72,7 +72,7 @@ class UserInfo
 }
 enum Color{Red,Blue,Black} 
 ```
-## Get config
+## 3.Get config
 ```
  var user = SuperConfig<UserInfo>.Value;
 ```
