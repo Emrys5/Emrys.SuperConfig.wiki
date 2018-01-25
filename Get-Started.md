@@ -1,5 +1,24 @@
 # Easy to use config.
-## 1.Configuration in Web.config/App.config
+
+## 1.new class name is UserInfo
+```
+class UserInfo
+{
+    public string UserName { get; set; }
+    public string Email { get; set; }
+    public int Age { get; set; }
+    public string BlogUrl { get; set; }
+    public Color FavoriteColor { get; set; }
+    public Color DislikeColor { get; set; }
+    public KeyValuePair<int, string> Sports { get; set; }
+    public List<string> Language { get; set; }
+    public List<UserInfo> Family { get; set; }
+    public UserInfo[] Friends { get; set; }
+    public Dictionary<int, UserInfo> Colleagues { get; set; } 
+}
+enum Color{Red,Blue,Black} 
+```
+## 2.Configuration in Web.config/App.config
 ```
 <?xml version="1.0" encoding="utf-8" ?>
 <configuration>
@@ -53,24 +72,6 @@
     </colleagues>
   </userInfo>
 </configuration>
-```
-## 2.A new class name is UserInfo
-```
-class UserInfo
-{
-    public string UserName { get; set; }
-    public string Email { get; set; }
-    public int Age { get; set; }
-    public string BlogUrl { get; set; }
-    public Color FavoriteColor { get; set; }
-    public Color DislikeColor { get; set; }
-    public KeyValuePair<int, string> Sports { get; set; }
-    public List<string> Language { get; set; }
-    public List<UserInfo> Family { get; set; }
-    public UserInfo[] Friends { get; set; }
-    public Dictionary<int, UserInfo> Colleagues { get; set; } 
-}
-enum Color{Red,Blue,Black} 
 ```
 ## 3.Get config
 ```
